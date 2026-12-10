@@ -155,3 +155,28 @@ th,td{padding:12px 15px;font-size:10px}.summary-row{padding:11px 15px;font-size:
 .quick-add{width:42px;height:42px;font-size:25px}.urban-demo-footer{font-size:11px}.photo-credit{font-size:10px}
 .cart-panel{font-size:14px}.cart-head>div>span,.cart-item small,.cart-disclaimer{font-size:12px}.cart-item strong,.cart-item>b,.cart-total{font-size:14px}.cart-empty{font-size:14px;line-height:1.6}
 @media(max-width:700px){.urban-header nav button{font-size:12px}.urban-cart{font-size:12px}.urban-intro>p{font-size:14px}.urban-toolbar input,.urban-sort select{font-size:13px}.urban-toolbar>span{font-size:12px}.product-description strong,.product-description>b{font-size:14px}.product-description span{font-size:11px}.product-badge{font-size:9px}.urban-demo-footer{font-size:10px}}
+
+/* Portfolio audit: darker supporting copy and comfortable photo-credit target. */
+.urban-header nav button:not(.active){color:#62645c}
+.urban-intro>p,.urban-toolbar>span,.product-description span,.urban-demo-footer{color:#5e6258}
+.photo-credit{display:inline-flex;align-items:center;min-height:28px;padding:4px 8px;border-radius:3px;font-size:10px;line-height:1.3;background:#15181173;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:700px){.photo-credit{display:none}}
+.urban-intro h1{font:500 clamp(56px,7vw,92px)/.92 var(--display);letter-spacing:-.075em;margin:20px 0 0;color:#242522}
+.urban-intro h1 em{color:#718268;font-weight:400}
+
+.photo-credit{bottom:56px}
+@media(max-width:700px){.photo-credit{display:none}}
+
+@media(max-width:700px){
+  .urban-header{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;height:auto;min-height:64px;padding:10px 14px}
+  .urban-logo{font-size:24px}
+  .urban-header nav{position:static;display:flex;align-items:center;justify-content:center;gap:8px;min-width:0}
+  .urban-header nav button{font-size:10px!important;letter-spacing:-.02em;padding:8px 0;white-space:nowrap}
+  .urban-cart{font-size:10px;padding:8px 9px;white-space:nowrap}
+  .urban-toolbar{gap:8px}
+  .urban-toolbar>span{white-space:nowrap;flex:none}
+  .urban-toolbar>label:first-child{min-width:0;flex:1}
+  .urban-toolbar>label:first-child input{width:100%;min-width:0}
+  .urban-sort{flex:none;max-width:96px}
+  .urban-sort select{max-width:76px}
+}
