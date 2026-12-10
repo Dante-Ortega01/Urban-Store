@@ -146,3 +146,12 @@ th,td{padding:12px 15px;font-size:10px}.summary-row{padding:11px 15px;font-size:
 @media(max-width:1000px){.product-image{min-height:210px}}
 @media(max-width:700px){.product-image{min-height:0;aspect-ratio: .82}.urban-intro>div>span{font-size:7px}.urban-product:hover .product-photo{transform:none}}
 @media(max-width:420px){.product-image{height:auto;min-height:0;aspect-ratio:1 / 1.05}}
+/* Portfolio readability pass: product names and shopping controls lead clearly. */
+.urban-top{height:34px;font-size:10px;letter-spacing:.11em}
+.urban-header{height:80px}.urban-logo{font-size:34px}.urban-header nav button{font-size:14px}.urban-cart{font-size:14px;padding:11px 17px}
+.urban-intro>div>span{font-size:10px}.urban-intro>p{font-size:16px;line-height:1.75;max-width:320px}
+.urban-toolbar{padding:14px 0}.urban-toolbar input,.urban-sort select{font-size:14px}.urban-toolbar>span{font-size:13px}
+.product-badge{font-size:10px}.product-description strong,.product-description>b{font-size:16px}.product-description span{font-size:12px}
+.quick-add{width:42px;height:42px;font-size:25px}.urban-demo-footer{font-size:11px}.photo-credit{font-size:10px}
+.cart-panel{font-size:14px}.cart-head>div>span,.cart-item small,.cart-disclaimer{font-size:12px}.cart-item strong,.cart-item>b,.cart-total{font-size:14px}.cart-empty{font-size:14px;line-height:1.6}
+@media(max-width:700px){.urban-header nav button{font-size:12px}.urban-cart{font-size:12px}.urban-intro>p{font-size:14px}.urban-toolbar input,.urban-sort select{font-size:13px}.urban-toolbar>span{font-size:12px}.product-description strong,.product-description>b{font-size:14px}.product-description span{font-size:11px}.product-badge{font-size:9px}.urban-demo-footer{font-size:10px}}
