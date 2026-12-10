@@ -180,3 +180,6 @@ th,td{padding:12px 15px;font-size:10px}.summary-row{padding:11px 15px;font-size:
   .urban-sort{flex:none;max-width:96px}
   .urban-sort select{max-width:76px}
 }
+@media(max-width:700px){
+  .photo-credit{display:inline-flex;right:8px;bottom:52px;max-width:calc(100% - 74px);min-height:28px;padding:4px 8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9px}
+}
